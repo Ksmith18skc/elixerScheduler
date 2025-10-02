@@ -1,6 +1,6 @@
 # 📅 SI Scheduler
 
-A scheduling system built with Elixir to assign Supplemental Instruction (SI) sessions to workers based on availability, preferences, and room constraints.
+A scheduling system built with Elixir programming language to assign Supplemental Instruction (SI) sessions to workers based on availability, preferences, and room constraints.
 
 ---
 
